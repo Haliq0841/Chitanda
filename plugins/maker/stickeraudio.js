@@ -1,3 +1,4 @@
+//kredit JamvanHax0r — Fiony Bot
 import ffmpeg from 'fluent-ffmpeg'
 import { randomBytes } from 'node:crypto'
 import { mkdir, readFile, unlink, writeFile } from 'node:fs/promises'
