@@ -516,6 +516,7 @@ async function connectWA(activeSessionId, sessionConfig, onPairingCode = null) {
     mediaTimeoutMs: Number(setting.mediaTimeoutMs) > 0 ? Number(setting.mediaTimeoutMs) : 120000,
     markOnlineOnConnect: !sessionConfig.type === 'self',
   })
+  sock.messageHistoryStore = store.session(activeSessionId).messages
   scheduleDailyMessageHistoryCleanup(activeSessionId)
   let connectionOpen = false
   sock.isConnected = () => connectionOpen
